@@ -53,8 +53,8 @@ const FAQS: Faq[] = [
     q: "What's the top speed?",
     a: (
       <>
-        The firmware caps the drivetrain at 6 m/s, and the driver ships with
-        the full range unlocked. The caps can be lowered for a classroom; the{' '}
+        The top speed is 4 m/s (14.4 km/h), and the driver ships with the
+        full range unlocked. Speed caps can be set lower for a classroom; the{' '}
         <a href="/docs/api-reference/ros2/params" style={{ color: NB.neoboticsRed, fontWeight: 700 }}>
           ROS 2 params
         </a>{' '}

@@ -243,4 +243,5 @@ One merged docs PR is one version bump. The changelog entry and the
 `version.ts` bump ride in the same PR as the change. MAJOR is a new car
 generation or a ground-up restructure, MINOR is a change to the page list or
 a substantial rewrite of a page, PATCH is everything else. The PR body
-quotes the changelog entry.
+quotes the changelog entry. The PR title starts with the docs version it
+introduces: `<docs version>: <PR title>`.

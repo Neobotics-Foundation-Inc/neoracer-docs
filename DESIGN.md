@@ -226,7 +226,7 @@ A page that is not ready ships with `disabled: true` on its `nav.ts` leaf.
 It renders greyed out and unclickable in the sidebar, is excluded from the
 search index, and keeps its numeral slot in its section. A page un-gates
 only once its procedure has been run end to end on real hardware, and
-un-gating is a MINOR version bump (see `CHANGELOG.md`).
+un-gating is a PATCH version bump (see `CHANGELOG.md`).
 
 ## Legal pages
 
@@ -241,7 +241,7 @@ truth; the page never restates its content.
 
 One merged docs PR is one version bump. The changelog entry and the
 `version.ts` bump ride in the same PR as the change. MAJOR is a new car
-generation or a ground-up restructure, MINOR is a change to the page list or
-a substantial rewrite of a page, PATCH is everything else. The PR body
-quotes the changelog entry. The PR title starts with the docs version it
+generation or a ground-up restructure, MINOR is a new section of the docs,
+PATCH is everything else, including a page added, removed, un-gated or
+rewritten. The PR body quotes the changelog entry. The PR title starts with the docs version it
 introduces: `<docs version>: <PR title>`.

@@ -7,12 +7,30 @@ Versions follow semantic versioning, adapted for documentation:
 
 - **MAJOR**: the docs cover a new car generation, or a ground-up restructure.
   1.0.0 is reserved for the release where no page is gated.
-- **MINOR**: the page list changes (a page added, removed, or moved between
-  sections), or a page is substantially rewritten.
-- **PATCH**: everything else: corrections, polish, and small content
-  additions within existing pages.
+- **MINOR**: a new section of the docs (a new sidebar group).
+- **PATCH**: everything else: a page added, removed, un-gated or rewritten,
+  corrections, polish, and content additions within existing pages.
 
 Each merged pull request bumps the version once and adds its entry here.
+
+## [0.9.1] - 2026-12-27 (#23)
+
+### Changed
+
+- API Reference, CLI: the four pages (Overview, Running, Services,
+  Maintenance) are rewritten for driver 0.9.3. The Overview lists every
+  `racecar` subcommand by group. Running covers `status`, `check`, `health`,
+  `map`, `nav`, `calibrate`, `log`, `teleop`, `launch`, `handbook` and `ws`.
+  Services lists the core stack, the on-demand units and the lab dashboards,
+  each with its port and path. Maintenance covers the setup phases, the
+  guided car setup, `update`, `library`, `profile`, `data`, `udev` and
+  `cleanup`. The old `racecar mapping` and `racecar navigation` sections are
+  gone; those commands were removed from the driver in 0.9.0.
+- The CLI pages appear in the sidebar as Overview, Running, Services,
+  Maintenance, in the order the Overview uses.
+- The versioning rule: a page added, removed, un-gated or rewritten is a
+  PATCH bump. MINOR is reserved for a new section of the docs. Docs versions
+  are independent of driver versions.
 
 ## [0.9.0] - 2026-10-29 (#21)
 

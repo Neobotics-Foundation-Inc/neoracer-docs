@@ -33,7 +33,7 @@ export default function RobotModelPage() {
 
       <MouseFollowGlow>
         <section style={{ position: 'relative', paddingBottom: 28, paddingTop: 24 }}>
-          <GhostNumeral n="08" top={-30} right={-20} size={420} />
+          <GhostNumeral n="09" top={-30} right={-20} size={420} />
           <div style={{ position: 'relative', zIndex: 1 }}>
             <DisplayHeading size="xl">
               THE ROBOT <Red>MODEL</Red>

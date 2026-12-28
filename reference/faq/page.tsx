@@ -100,6 +100,20 @@ const FAQS: Faq[] = [
     ),
   },
   {
+    group: 'software',
+    q: 'Why does the Terminal app say "Not allowed from this network"?',
+    a: (
+      <>
+        The Terminal app accepts logins from the car&apos;s access point and from the
+        cudy router&apos;s network. To log in from another network, set{' '}
+        <code style={{ fontFamily: NB.monoFont }}>terminal: {'{'}allow_lan: true{'}'}</code>{' '}
+        in <code style={{ fontFamily: NB.monoFont }}>~/.config/racecar/car.yaml</code> on
+        the car and run{' '}
+        <code style={{ fontFamily: NB.monoFont }}>racecar service restart terminal</code>.
+      </>
+    ),
+  },
+  {
     group: 'classroom',
     q: 'How do multiple cars share one classroom?',
     a: (

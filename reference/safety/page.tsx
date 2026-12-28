@@ -68,9 +68,12 @@ export default function SafetyPage() {
               <>Drive indoors, on smooth and dry floors. The electronics are not rated for moisture, sand, or grit.</>,
               <>Keep people, pets, and breakable objects out of the driving area. Keep at least 1 m of clearance. The car&apos;s top speed is 4 m/s (14.4 km/h).</>,
               <>Keep hands, hair, and loose clothing away from the wheels and drivetrain while the car is powered.</>,
-              <>Watch every autonomous run with the transmitter in hand. Flip{' '}
-                <code style={{ fontFamily: NB.monoFont }}>SWB</code> up to take
-                manual control at any time.</>,
+              <>Watch every autonomous run with the remote control in hand. Flip the mode switch{' '}
+                <code style={{ fontFamily: NB.monoFont }}>SWB</code> UP to take
+                manual control at any time. This stops every program on the Jetson from driving the car.</>,
+              <>Flip <code style={{ fontFamily: NB.monoFont }}>SWB</code> UP before you switch the remote control off. With SWB DOWN, a switched-off remote control is not detected and the Jetson keeps driving.</>,
+              <>The Drive panel on the Mapper and Planner pages drives the car at full speed while a map is loaded. While a map is being built, the speed is capped at about 0.5 m/s. Keep the same clearance as for a manual run.</>,
+              <>The lidar, steering and dynamics calibration steps drive the car by themselves. Clear the floor space the step asks for before you flip SWB DOWN.</>,
               <>If a sensor malfunctions, switch to manual control, stop the
                 program, and troubleshoot the sensor connections. See{' '}
                 <Link href="/docs/reference/troubleshooting" style={{ color: NB.neoboticsRed, fontWeight: 700 }}>Troubleshooting</Link>.</>,

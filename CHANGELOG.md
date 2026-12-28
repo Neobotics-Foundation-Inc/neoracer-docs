@@ -13,6 +13,32 @@ Versions follow semantic versioning, adapted for documentation:
 
 Each merged pull request bumps the version once and adds its entry here.
 
+## [0.9.3] - 2026-12-28 (#25)
+
+### Added
+
+- Reference, FAQ: what "X is driving." means, whether the car can drive
+  itself to a point, and which driver version a car runs.
+
+### Changed
+
+- Reference, Troubleshooting: rewritten for driver 0.9.3. First checks use
+  racecar status, racecar service status and racecar check. New sections:
+  The car does not drive (the mode switch, one program at a time, navigation
+  goals, the half-second stop), Web pages (502, Could not start, the pages
+  after an update, the browser cache, the Terminal network rule) and Health
+  checks (the kernel log row, the input row, the battery row, shake and
+  poke). Power gains the battery warning levels, Remote control replaces
+  Transmitter and gains the switched-off remote control and the channel
+  mapping, IMU gains the topics that are silent for 2 s after a program
+  starts, the steering drift row points at racecar calibrate steering, and
+  Wi-Fi pings neoracer.local first.
+- Reference, Safety: the driving rules name the remote control and its mode
+  switch, and add the switched-off remote control, the Drive panel's speed
+  and the calibration steps that drive the car.
+- Reference, Passwords: the car login row covers the Terminal app and the
+  Setup page.
+
 ## [0.9.2] - 2026-12-28 (#24)
 
 ### Added

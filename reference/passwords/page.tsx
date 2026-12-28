@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://neobotics.org/docs/reference/passwords' },
   title: 'Passwords · Reference · NeoRacer Docs',
   description:
-    'Every password the car ships with: the Wi-Fi networks, the router admin, the car login, and RustDesk, with where to change each one.',
+    'Every password the car ships with: the Wi-Fi networks, the router admin, the car login used by SSH, the Terminal app and the Setup page, and RustDesk, with where to change each one.',
 };
 
 const mono = { fontFamily: NB.monoFont } as const;
@@ -87,7 +87,7 @@ export default function PasswordsPage() {
                     change: 'From the router dashboard. Not covered in these docs yet.',
                   },
                   {
-                    what: 'Car login (SSH and desktop)',
+                    what: 'Car login (SSH, desktop, the Terminal app and the Setup page)',
                     user: 'racecar',
                     pw: 'neobotics',
                     change: (

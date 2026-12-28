@@ -114,6 +114,50 @@ const FAQS: Faq[] = [
     ),
   },
   {
+    group: 'software',
+    q: 'What does "X is driving." mean?',
+    a: (
+      <>
+        Only one program drives the car at a time. The page shows which one has
+        the car: a lab dashboard, a navigation goal, a calibration run or a
+        student program. Stop that program, or wait for it to end. A notebook
+        keeps the car until its kernel is restarted. The home page header shows
+        the same, and <code style={{ fontFamily: NB.monoFont }}>racecar status</code>{' '}
+        has a <code style={{ fontFamily: NB.monoFont }}>driving</code> row.
+      </>
+    ),
+  },
+  {
+    group: 'software',
+    q: 'Can the car drive itself to a point?',
+    a: (
+      <>
+        Yes, since driver 0.9.3. Build a map in the Mapper app, load it, then
+        send a goal with <code style={{ fontFamily: NB.monoFont }}>racecar nav</code>{' '}
+        or run a mission in the Planner app. The commands are on{' '}
+        <a href="/docs/api-reference/cli/running" style={{ color: NB.neoboticsRed, fontWeight: 700 }}>
+          CLI &middot; Running
+        </a>.
+      </>
+    ),
+  },
+  {
+    group: 'classroom',
+    q: 'Which driver version does a car run?',
+    a: (
+      <>
+        The footer of every{' '}
+        <a href="/docs/software/web-apps" style={{ color: NB.neoboticsRed, fontWeight: 700 }}>
+          web app
+        </a>{' '}
+        on the car shows the driver version and the drive board&apos;s firmware
+        version.{' '}
+        <code style={{ fontFamily: NB.monoFont }}>racecar update</code> brings
+        the car to the current release.
+      </>
+    ),
+  },
+  {
     group: 'classroom',
     q: 'How do multiple cars share one classroom?',
     a: (

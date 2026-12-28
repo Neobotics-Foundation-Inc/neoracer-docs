@@ -13,6 +13,31 @@ Versions follow semantic versioning, adapted for documentation:
 
 Each merged pull request bumps the version once and adds its entry here.
 
+## [0.9.2] - 2026-12-28 (#24)
+
+### Added
+
+- Software: a Web apps page, after Networking. It describes the home page on
+  port 8080, the System Health page, the thirteen apps with their addresses,
+  the Car Profile app with its Setup, Calibration, Checks and Handbook pages,
+  and the Terminal app with its layout, presets and shortcuts.
+- Reference, FAQ: why the Terminal app says "Not allowed from this network",
+  and the setting that allows another network.
+
+### Changed
+
+- Software, File system: rewritten for driver 0.9.3. The home directory table
+  gains neoracer_data, backups and .config/racecar, a data root section lists
+  the folders under neoracer_data, jupyter_ws shows its data and maps links
+  and the library link into /opt/neoracer-os, the Files app is described
+  there, and JupyterLab opens at its /jupyter/ address. The old data folder
+  and the osracer_ws listing are gone.
+- Software, Networking: the Services section opens the home page and the
+  apps by their names, and the Terminal app joins SSH and Remote desktop as
+  a way to connect.
+- The addresses on the Web apps, File system and Networking pages lead with
+  neoracer.local, with the router and access point IPs as the fallback.
+
 ## [0.9.1] - 2026-12-27 (#23)
 
 ### Changed

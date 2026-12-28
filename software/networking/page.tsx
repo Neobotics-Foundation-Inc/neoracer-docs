@@ -241,8 +241,9 @@ racecar setup networking --reset             # back to the defaults`}</Code>
                 in as <code style={{ fontFamily: NB.monoFont }}>racecar</code> at the
                 address for your network:
               </p>
-              <Code lang="bash">{`ssh racecar@192.168.10.100     # cudy router
-ssh racecar@10.42.0.1          # access point
+              <Code lang="bash">{`ssh racecar@neoracer.local     # on either network
+ssh racecar@192.168.10.100     # cudy router, if the name does not resolve
+ssh racecar@10.42.0.1          # access point, if the name does not resolve
 # password: neobotics`}</Code>
             </div>
 
@@ -253,6 +254,18 @@ ssh racecar@10.42.0.1          # access point
                 done in{' '}
                 <Link href="/docs/software/remote-desktop" style={{ color: NB.neoboticsRed, fontWeight: 700 }}>
                   Remote desktop
+                </Link>.
+              </p>
+            </div>
+
+            <div style={{ marginTop: 22 }}>
+              <MonoLabel>The Terminal app</MonoLabel>
+              <p style={{ fontFamily: NB.bodyFont, fontSize: 15.5, lineHeight: 1.65, color: NB.textMutedBeige, maxWidth: 720, marginTop: 0 }}>
+                A command line on the car in your browser, without SSH. Open the
+                Terminal tile on the car&apos;s home page and log in with the racecar
+                password. It is described on{' '}
+                <Link href="/docs/software/web-apps" style={{ color: NB.neoboticsRed, fontWeight: 700 }}>
+                  Web apps
                 </Link>.
               </p>
             </div>
@@ -269,23 +282,24 @@ ssh racecar@10.42.0.1          # access point
             </DisplayHeading>
             <p style={{ fontFamily: NB.bodyFont, fontSize: 16, lineHeight: 1.65, color: NB.textMutedBeige, maxWidth: 720 }}>
               The car runs its whole stack as services on boot: the driver, the
-              watchdog, the health dashboard, and JupyterLab. The latter two are
-              webpages and can be accessed via the browser.
+              home page and the web apps, and JupyterLab. The pages open in a
+              browser at the car&apos;s address.
             </p>
-            <Code lang="bash">{`http://192.168.10.100:8080     # health dashboard   (10.42.0.1 on the AP)
-http://192.168.10.100:8888     # JupyterLab        (10.42.0.1 on the AP)`}</Code>
+            <Code lang="bash">{`http://neoracer.local/             # the home page
+http://192.168.10.100/jupyter/     # JupyterLab
+http://10.42.0.1/mapper/           # the Mapper`}</Code>
             <p style={{ fontFamily: NB.bodyFont, fontSize: 16, lineHeight: 1.65, color: NB.textMutedBeige, maxWidth: 720, marginTop: 18 }}>
-              Each address is two parts. The first is the car&apos;s IP, which
-              depends on the network you picked:{' '}
+              Each address is two parts. The first is the car&apos;s name,{' '}
+              <code style={{ fontFamily: NB.monoFont }}>neoracer.local</code>, which
+              your device resolves to the car on either network. If the name does
+              not resolve on your device, use the car&apos;s IP instead:{' '}
               <code style={{ fontFamily: NB.monoFont }}>192.168.10.100</code> on
               the cudy router, or{' '}
               <code style={{ fontFamily: NB.monoFont }}>10.42.0.1</code> on the
-              Jetson access point. The second is the port after the colon, which
-              picks the service:{' '}
-              <code style={{ fontFamily: NB.monoFont }}>:8080</code> for the
-              health dashboard and{' '}
-              <code style={{ fontFamily: NB.monoFont }}>:8888</code> for
-              JupyterLab. The IP changes with your network; the port does not.
+              Jetson access point. The second part is the app&apos;s name after the
+              slash. The home page lists every app, and{' '}
+              <Link href="/docs/software/web-apps" style={{ color: NB.neoboticsRed, fontWeight: 700 }}>Web apps</Link>{' '}
+              describes them.
             </p>
             <Callout type="note" title="Maintain services on the car">
               There is nothing to start after a boot. Check or restart the

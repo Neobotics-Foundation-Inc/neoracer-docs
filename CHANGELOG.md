@@ -13,6 +13,35 @@ Versions follow semantic versioning, adapted for documentation:
 
 Each merged pull request bumps the version once and adds its entry here.
 
+## [0.9.6] - 2026-12-28 (#28)
+
+### Added
+
+- API Reference, Python: rc.slam and rc.nav pages, after rc.vision. rc.slam
+  reads the car's position on a lidar map, the map itself and whether the
+  position can be trusted, with the OccupancyMap. rc.nav sends the car to a
+  point on the loaded map from a program, with its status words and the
+  NeoRacer example that uses the mode switch.
+
+### Changed
+
+- API Reference, ROS 2, Topics: the list covers driver 0.9.3. /battery is
+  replaced by /battery/state, and /odom/integrated, /battery/estimate,
+  /dotmatrix/alert, /rc/link, /controller/firmware, /diagnostics, the
+  autonomy topics and services, and the navigation topics are added. The
+  drive pipeline is a figure in the style of the hardware system diagram: the
+  remote control and the program at the top, the mux, the throttle and
+  controller nodes and the drive board below, with the topic names on the
+  arrows and the two positions of the mode switch SWB. The lede links to the
+  driver repository.
+- API Reference, ROS 2, Params: rewritten for driver 0.9.3. Values change
+  through the car profile, which a driver update keeps. The throttle section
+  gains speed_cap and the mapping caps, the controller section carries the
+  shipped remote control range and channels and the steering trim as stored
+  by racecar calibrate steering, and new sections cover the odometry scales,
+  the battery guard levels, the navigation speeds and the calibration
+  ranges.
+
 ## [0.9.5] - 2026-12-28 (#27)
 
 ### Changed

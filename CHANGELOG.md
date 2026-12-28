@@ -13,6 +13,20 @@ Versions follow semantic versioning, adapted for documentation:
 
 Each merged pull request bumps the version once and adds its entry here.
 
+## [0.9.5] - 2026-12-28 (#27)
+
+### Changed
+
+- Software, Navigation (Nav2): rewritten for driver 0.9.3 and no longer
+  gated. The page describes how navigation works, the racecar nav commands,
+  the Planner app with the steps to run a mission, every button, what
+  happens during a mission, recording a mission, and saved missions. The old
+  racecar navigation, TEB, DWB and RViz procedure is gone; that command left
+  the driver with 0.9.0.
+- API Reference, CLI, Running: the nav section links to the Navigation page.
+- Software, Mapping (SLAM): the You'll need list names the NeoRacer and its
+  remote control as one item.
+
 ## [0.9.4] - 2026-12-28 (#26)
 
 ### Changed

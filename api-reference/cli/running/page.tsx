@@ -142,7 +142,9 @@ racecar health power --seconds 60`}</Code>
               <code style={mono}>racecar map</code> builds, saves and loads maps. Teleop must
               be running. Maps are stored in <code style={mono}>maps/</code> under the data
               root. The Mapper app at <code style={mono}>/mapper/</code> offers the same
-              functions in the browser.
+              functions in the browser. The{' '}
+              <Link href="/docs/software/mapping" style={link}>Mapping</Link> page walks
+              through building a map.
             </p>
             <Code lang="bash">{`racecar map start NAME        # start building a map
 racecar map save              # save the map being built

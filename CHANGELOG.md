@@ -13,6 +13,19 @@ Versions follow semantic versioning, adapted for documentation:
 
 Each merged pull request bumps the version once and adds its entry here.
 
+## [0.9.4] - 2026-12-28 (#26)
+
+### Changed
+
+- Software, Mapping (SLAM): rewritten for driver 0.9.3 and no longer gated.
+  The page describes the Mapper app, what it shows and its banner, the steps
+  to build a map with the remote control switches and the parked checks,
+  extending a map, loading a map to localize with Set pose and Find me, the
+  Drive panel and its speeds, the Camera panel, every button, and the
+  racecar map commands. The old racecar mapping, gmapping, Cartographer and
+  RViz procedure is gone; those commands left the driver with 0.9.0.
+- API Reference, CLI, Running: the map section links to the Mapping page.
+
 ## [0.9.3] - 2026-12-28 (#25)
 
 ### Added

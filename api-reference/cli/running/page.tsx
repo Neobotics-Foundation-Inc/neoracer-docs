@@ -181,7 +181,9 @@ racecar map recover NAME      # keep an autosave as the saved map`}</Code>
               <code style={mono}>racecar nav</code> drives the car to a goal on the loaded map.
               Load a map first with <code style={mono}>racecar map load</code>. Only one goal or
               mission runs at a time, whether it comes from the command line, the Planner app
-              or a student program.
+              or a student program. The{' '}
+              <Link href="/docs/software/navigation" style={link}>Navigation</Link> page
+              covers goals, missions and the Planner.
             </p>
             <Code lang="bash">{`racecar nav goal X Y HEADING      # drive to a pose: x and y in meters, heading in degrees
 racecar nav move 3                # drive 3 m forward; a negative value drives backward

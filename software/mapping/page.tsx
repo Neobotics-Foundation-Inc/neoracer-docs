@@ -57,8 +57,7 @@ export default function MappingPage() {
           <DashList
             items={[
               <>An indoor space with walls the lidar can see.</>,
-              <>The remote control.</>,
-              <>A NeoRacer.</>,
+              <>A NeoRacer with its remote control.</>,
               <>A device on the car&apos;s network, with a browser.</>,
             ]}
           />

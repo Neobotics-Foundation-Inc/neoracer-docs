@@ -13,6 +13,25 @@ Versions follow semantic versioning, adapted for documentation:
 
 Each merged pull request bumps the version once and adds its entry here.
 
+## [0.9.8] - 2026-12-28 (#30)
+
+### Changed
+
+- Setup, Prepare the car: the You'll need list asks for a USB keyboard and
+  mouse and a monitor, or a computer with RustDesk. The phase Plug in a monitor
+  and keyboard is now Log in to the car, with two tabs. Monitor and keyboard
+  keeps the steps as they were. Remote desktop leaves the HDMI plug in the car,
+  joins the car's Wi-Fi and connects with RustDesk, and links to Remote desktop
+  and Networking.
+- Setup, Connect to the router: the fallback address is a full http address,
+  and the table gives it for the home page and JupyterLab in a second column.
+- Hardware, Encoder: a photo of the encoder on the motor replaces the
+  placeholder.
+- Hardware, Chassis & CAD: the dimensions match the CAD in the hardware
+  repository: 480 mm long, 248 mm wide, 218 mm high, a 288 mm wheelbase and
+  84 mm wheels. Other measurements come from the STEP file, not the old
+  drawing.
+
 ## [0.9.7] - 2026-12-28 (#29)
 
 ### Changed

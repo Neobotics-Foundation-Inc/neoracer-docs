@@ -58,6 +58,8 @@ export default function EncodersPage() {
         <section style={{ paddingBottom: 32 }}>
           <SensorSheet
             title="The encoder"
+            image="/images/build/encoder.jpg"
+            alt="The encoder board on the rear end of the drive motor, with its wires, next to the ESC heatsink"
             specs={[
               ['Encoder type', 'Hall effect'],
               ['Location', 'Motor shaft'],

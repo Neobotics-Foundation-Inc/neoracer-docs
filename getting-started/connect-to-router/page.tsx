@@ -90,25 +90,26 @@ export default function ConnectToRouterPage() {
             THE <Red>WEB APPS</Red>
           </DisplayHeading>
           <p style={{ fontFamily: NB.bodyFont, fontSize: 16, lineHeight: 1.65, color: NB.textMutedBeige, maxWidth: 720 }}>
-            Once connected to the router, open the car by name at{' '}
-            <code style={{ fontFamily: NB.monoFont }}>http://neoracer.local/</code>. If the name does not resolve,
+            Once connected to the router, open{' '}
+            <code style={{ fontFamily: NB.monoFont }}>http://neoracer.local/</code> in a browser. If the name does not resolve,
             use the car&apos;s address on the router network,{' '}
-            <code style={{ fontFamily: NB.monoFont }}>192.168.10.100</code>. The next page uses JupyterLab.
+            <code style={{ fontFamily: NB.monoFont }}>http://192.168.10.100/</code>. The next page uses JupyterLab.
           </p>
           <DataTable
             columns={[
               { key: 'what', label: 'Key pages', accent: true },
               { key: 'where', label: 'Address', mono: true },
+              { key: 'where2', label: 'Router address', mono: true },
             ]}
             rows={[
-              { what: 'Home page (the web apps and System Health)', where: 'http://neoracer.local/' },
-              { what: 'JupyterLab (write and run code on the car)', where: 'http://neoracer.local/jupyter/' },
+              { what: 'Home page (the web apps and System Health)', where: 'http://neoracer.local/', where2: 'http://192.168.10.100/' },
+              { what: 'JupyterLab (write and run code on the car)', where: 'http://neoracer.local/jupyter/', where2: 'http://192.168.10.100/jupyter/' },
             ]}
           />
           <div style={{ marginTop: 18 }}>
             <DashList
               items={[
-                <>For the pages the car serves, see{' '}
+                <>For the other pages, see{' '}
                   <a href="/docs/software/web-apps" style={{ color: NB.neoboticsRed, fontWeight: 700 }}>Web apps</a>.</>,
                 <>For other ways to connect to the car, see{' '}
                   <a href="/docs/software/networking" style={{ color: NB.neoboticsRed, fontWeight: 700 }}>Networking</a>.</>,

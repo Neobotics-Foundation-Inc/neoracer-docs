@@ -110,22 +110,21 @@ export default function ChassisAndCadPage() {
               { key: 'value', label: 'Value' },
             ]}
             rows={[
-              { dim: 'Length', value: '380 mm' },
-              { dim: 'Width', value: '300 mm' },
-              { dim: 'Height', value: '220 mm' },
-              { dim: 'Wheelbase', value: '280 mm' },
-              { dim: 'Wheel diameter', value: '80 mm' },
+              { dim: 'Length', value: '480 mm, front bumper to rear wing' },
+              { dim: 'Width', value: '248 mm, across the tyres' },
+              { dim: 'Height', value: '218 mm' },
+              { dim: 'Wheelbase', value: '288 mm' },
+              { dim: 'Wheel diameter', value: '84 mm' },
               { dim: 'Weight', value: 'Under 3 kg' },
               { dim: 'Scale', value: '1:12' },
             ]}
           />
           <p style={{ fontFamily: NB.bodyFont, fontSize: 16, lineHeight: 1.65, color: NB.textMutedBeige, maxWidth: 720, marginTop: 16 }}>
-            For any measurement not listed here, open{' '}
+            For any other measurement, open{' '}
             <code style={{ fontFamily: NB.monoFont, color: NB.neoboticsRed }}>
-              neoracer-full-vehicle-drawing.dwg
+              neoracer-full-vehicle.step
             </code>{' '}
-            in the repository. It is the fully dimensioned 2D drawing of the
-            car.
+            in the repository.
           </p>
         </section>
       </ScrollReveal>

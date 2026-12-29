@@ -13,6 +13,17 @@ Versions follow semantic versioning, adapted for documentation:
 
 Each merged pull request bumps the version once and adds its entry here.
 
+## [0.9.9] - 2026-12-28 (#31)
+
+### Removed
+
+- Software, 3D model: the page rendered the vendor's URDF, not the driver's,
+  and told the reader to start the vendor stack and RViz. The driver's URDF
+  has no meshes.
+- API Reference, ROS 2, TF frames: the page described the vendor stack's
+  tree and static transforms the reader had to add. The driver of 0.9.3
+  publishes its own tree from its URDF and config/frames.yaml.
+
 ## [0.9.8] - 2026-12-28 (#30)
 
 ### Changed

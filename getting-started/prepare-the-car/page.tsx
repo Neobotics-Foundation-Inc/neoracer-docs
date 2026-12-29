@@ -11,7 +11,7 @@ import {
   ChromeBadge,
   ClockGlyph,
 } from '@/components/docs/Editorial';
-import { ScrollReveal, MouseFollowGlow, PhotoSteps } from '@/components/docs/Interactive';
+import { ScrollReveal, MouseFollowGlow, PhotoSteps, Tabs } from '@/components/docs/Interactive';
 import { SetupTimeline } from '@/components/docs/SetupTimeline';
 import { Crumbs, Callout, PrevNext } from '@/components/docs/DocsPrimitives';
 
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://neobotics.org/docs/getting-started/prepare-the-car' },
   title: 'Prepare the car · Setup · NeoRacer Docs',
   description:
-    'Get the car physically ready: fit the router, attach the Wi-Fi antennas, connect the Jetson peripherals, fit the battery and sidepods, plug in a monitor and keyboard, and get the car onto the internet. Then install the driver.',
+    'Get the car physically ready: fit the router, attach the Wi-Fi antennas, connect the Jetson peripherals, fit the battery and sidepods, log in to the car, and get the car onto the internet. Then install the driver.',
 };
 
 export default function PrepareTheCarPage() {
@@ -56,8 +56,15 @@ export default function PrepareTheCarPage() {
               <>The NeoRacer and its accessories.</>,
               <>The Cudy router.</>,
               <>A LiPo battery.</>,
-              <>A USB keyboard and mouse.</>,
-              <>A monitor with an HDMI cable.</>,
+              <>
+                A way to open the car&apos;s desktop, one of:
+                <DashList
+                  items={[
+                    <>A USB keyboard and mouse, and a monitor with an HDMI cable.</>,
+                    <>A computer with RustDesk installed.</>,
+                  ]}
+                />
+              </>,
               <>An internet connection.</>,
             ]}
           />
@@ -206,26 +213,54 @@ export default function PrepareTheCarPage() {
               ),
             },
             {
-              title: <>PLUG IN A MONITOR AND <Red>KEYBOARD</Red></>,
+              title: <>LOG IN TO THE <Red>CAR</Red></>,
               content: (
                 <>
-                  <DashList
-                    items={[
-                      <>Remove the HDMI plug already on the car and keep it somewhere safe. Whenever a monitor is not connected, it needs to be plugged back in.</>,
-                      <>Connect a monitor to the Jetson&apos;s HDMI output.</>,
-                      <>Connect a USB keyboard and mouse.</>,
-                      <>Power the car on and log in as{' '}
-                        <code style={{ fontFamily: NB.monoFont }}>racecar</code> (password{' '}
-                        <code style={{ fontFamily: NB.monoFont }}>neobotics</code>).</>,
+                  <p style={{ fontFamily: NB.bodyFont, fontSize: 16, lineHeight: 1.65, color: NB.textMutedBeige, maxWidth: 720 }}>
+                    Open the car&apos;s desktop in one of two ways.
+                  </p>
+                  <Tabs
+                    ariaLabel="Way to reach the desktop"
+                    tabs={[
+                      {
+                        label: 'Monitor and keyboard',
+                        content: (
+                          <DashList
+                            items={[
+                              <>Remove the HDMI plug already on the car and keep it somewhere safe. Whenever a monitor is not connected, it needs to be plugged back in.</>,
+                              <>Connect a monitor to the Jetson&apos;s HDMI output.</>,
+                              <>Connect a USB keyboard and mouse.</>,
+                              <>Power the car on and log in as{' '}
+                                <code style={{ fontFamily: NB.monoFont }}>racecar</code> (password{' '}
+                                <code style={{ fontFamily: NB.monoFont }}>neobotics</code>).</>,
+                            ]}
+                          />
+                        ),
+                      },
+                      {
+                        label: 'Remote desktop',
+                        content: (
+                          <DashList
+                            items={[
+                              <>Leave the HDMI plug in the car. It keeps the desktop rendering for the remote session.</>,
+                              <>Power the car on and give the router a minute to boot.</>,
+                              <>On your computer, join the car&apos;s Wi-Fi,{' '}
+                                <code style={{ fontFamily: NB.monoFont }}>neoracer-XXXX</code>, with the password{' '}
+                                <code style={{ fontFamily: NB.monoFont }}>neobotics</code>. The name is on the sticker on the car. More detailed steps are on{' '}
+                                <Link href="/docs/getting-started/connect-to-router" style={{ color: NB.neoboticsRed, fontWeight: 700 }}>Connect to the router</Link>.</>,
+                              <>Open RustDesk, connect to{' '}
+                                <code style={{ fontFamily: NB.monoFont }}>192.168.10.100</code> (password{' '}
+                                <code style={{ fontFamily: NB.monoFont }}>Neo-2026</code>) and log in as{' '}
+                                <code style={{ fontFamily: NB.monoFont }}>racecar</code> (password{' '}
+                                <code style={{ fontFamily: NB.monoFont }}>neobotics</code>). More detailed RustDesk steps are on{' '}
+                                <Link href="/docs/software/remote-desktop" style={{ color: NB.neoboticsRed, fontWeight: 700 }}>Remote desktop</Link>, and the other ways onto the car are on{' '}
+                                <Link href="/docs/software/networking" style={{ color: NB.neoboticsRed, fontWeight: 700 }}>Networking</Link>.</>,
+                            ]}
+                          />
+                        ),
+                      },
                     ]}
                   />
-                  <Callout type="note" title="Alternative: Remote desktop option">
-                    If there is no access to a monitor and keyboard, you can use the{' '}
-                    <Link href="/docs/software/remote-desktop" style={{ color: NB.neoboticsRed, textDecoration: 'underline' }}>
-                      remote desktop option
-                    </Link>{' '}
-                    and connect to the car using your computer.
-                  </Callout>
                 </>
               ),
             },

@@ -102,9 +102,10 @@ export default function TestTheSystemPage() {
             items={[
               {
                 text: <>Open{' '}
-                  <code style={{ fontFamily: NB.monoFont }}>http://192.168.10.100:8888</code>{' '}
-                  in a browser. JupyterLab opens with the file browser on the left.</>,
-                photos: [{ src: '/images/jupyter/jupyter_opening_page.png', alt: 'JupyterLab open in a browser at 192.168.10.100:8888, with the file browser highlighted on the left' }],
+                  <code style={{ fontFamily: NB.monoFont }}>http://neoracer.local/jupyter/</code>{' '}
+                  in a browser, or <code style={{ fontFamily: NB.monoFont }}>http://192.168.10.100/jupyter/</code>{' '}
+                  if the name does not resolve. JupyterLab opens with the file browser on the left.</>,
+                photos: [{ src: '/images/jupyter/jupyter_opening_page.png', alt: 'JupyterLab open in a browser, with the file browser highlighted on the left' }],
               },
               {
                 text: <>In the file browser, go to{' '}

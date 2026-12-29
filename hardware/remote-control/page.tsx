@@ -149,7 +149,7 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://neobotics.org/docs/hardware/remote-control' },
   title: 'Remote control · Hardware · NeoRacer Docs',
   description:
-    'The Flysky FS-i6S transmitter: the sticks and switches, SWB to hand control between manual and autonomy, SWA for slow or fast manual driving, and how to remap the auxiliary channels to S.BUS output.',
+    'The Flysky FS-i6S remote control: the sticks and switches, SWB to hand control between manual and autonomy, SWA for slow or fast manual driving, and how to remap the auxiliary channels to S.BUS output.',
 };
 
 export default function RemoteControlPage() {
@@ -173,9 +173,9 @@ export default function RemoteControlPage() {
             <p style={{ fontFamily: NB.bodyFont, fontSize: 18, lineHeight: 1.55, color: NB.textMutedBeige, maxWidth: 700 }}>
               The car ships with a{' '}
               <InfoNote term="Flysky FS-i6S" title="Flysky FS-i6S">
-                The handheld radio transmitter included with the car. Two sticks for throttle and steering, plus top switches mapped to auxiliary channels.
+                The handheld remote control included with the car. Two sticks for throttle and steering, plus top switches mapped to auxiliary channels.
               </InfoNote>{' '}
-              transmitter. In the Flysky box, there is the controller, its
+              remote control. In the Flysky box, there is the remote control, its
               manual, a micro-USB cable, and a bracket.
             </p>
           </div>
@@ -188,7 +188,7 @@ export default function RemoteControlPage() {
           <SensorSheet
             title="Flysky FS-i6S"
             image="/images/controller/flysky-sheet.jpg"
-            alt="The Flysky FS-i6S transmitter"
+            alt="The Flysky FS-i6S remote control"
             wideSpecs
             imageStyle={{ objectFit: 'contain', padding: '20px 18px' }}
             specs={[
@@ -203,8 +203,8 @@ export default function RemoteControlPage() {
               ['Size', '179 × 81 × 161 mm'],
             ]}
           >
-            A touchscreen controller used to manually drive the NeoRacer and
-            enable autonomy. Before use, we recommend reading the Flysky
+            A touchscreen remote control used to drive the NeoRacer by hand
+            and to enable autonomy. Before use, we recommend reading the Flysky
             manual along with this page.
           </SensorSheet>
         </section>
@@ -214,11 +214,11 @@ export default function RemoteControlPage() {
       <ScrollReveal>
         <section style={{ paddingBottom: 40 }}>
           <DisplayHeading size="lg">
-            USING THE <Red>CONTROLLER</Red>
+            USING THE <Red>REMOTE CONTROL</Red>
           </DisplayHeading>
           <div style={{ marginTop: 18 }}>
             <Fig
-              label="FIG. A / THE TRANSMITTER"
+              label="FIG. A / THE REMOTE CONTROL"
               bg={NB.haloWhite}
               caption={
                 <>
@@ -243,7 +243,7 @@ export default function RemoteControlPage() {
               <><strong>Left stick: throttle.</strong> Push it up to drive forward. Pull it down to reverse. Let it return to the centre to stop.</>,
               <><strong>Right stick: steering.</strong> Push it left to turn left and right to turn right.</>,
               <><strong>SWA: manual speed.</strong> Up is slow mode, which limits the throttle to 15% of full power. Down is fast mode.</>,
-              <><strong>SWB: mode.</strong> This switch decides who drives the car.</>,
+              <><strong>SWB: mode.</strong> This switch selects who drives the car.</>,
             ]}
           />
           <div style={{ margin: '18px 0' }}>
@@ -254,22 +254,22 @@ export default function RemoteControlPage() {
                 { key: 'who', label: 'Who drives' },
               ]}
               rows={[
-                { mode: 'Manual (RC)', pos: 'Up', who: 'You drive the car with the sticks.' },
-                { mode: 'Autonomous', pos: 'Down', who: 'Your code drives the car.' },
+                { mode: 'Manual (RC)', pos: 'Up', who: 'The user drives the car with the sticks.' },
+                { mode: 'Autonomous', pos: 'Down', who: 'A program or navigation drives the car.' },
               ]}
             />
           </div>
           <DashList
             items={[
-              <><strong>Power.</strong> Hold both side buttons until the transmitter beeps to turn it on or off.</>,
+              <><strong>Power.</strong> Hold both side buttons until the remote control beeps to turn it on or off.</>,
             ]}
           />
-          <Callout type="warn" title="Turn the controller on before the car">
-            While the controller is off, the car stays in the mode it was last
+          <Callout type="warn" title="Turn the remote control on before the car">
+            While the remote control is off, the car stays in the mode it was last
             put in. If you left it in autonomous mode and you power the car on
             with a program already running, such as the wall following
             dashboard, the car can start driving on its own straight away.
-            Always turn the controller on first and the car second, so SWB sets
+            Always turn the remote control on first and the car second, so SWB sets
             the mode before the car can move.
           </Callout>
         </section>
@@ -282,10 +282,10 @@ export default function RemoteControlPage() {
             CHANNEL MAPPING + <Red>S.BUS</Red>
           </DisplayHeading>
           <p style={{ fontFamily: NB.bodyFont, fontSize: 16, lineHeight: 1.65, color: NB.textMutedBeige, maxWidth: 720 }}>
-            The transmitter ships mapped for the car. However, it is good to
+            The remote control ships mapped for the car. However, it is good to
             get familiar with some settings in the Flysky&apos;s menu. If the
-            receiver gets reset or you swap transmitters, you can remap and
-            reset the output method for the controller.
+            receiver gets reset or you swap remote controls, you can remap and
+            reset the output method for the remote control.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2" style={{ gap: 22, marginTop: 26 }}>
@@ -296,7 +296,7 @@ export default function RemoteControlPage() {
               alt="The FS-i6S home screen, showing the two timers, the fly mode, and the TX and RX battery indicators in the top right"
             >
               <CardText>
-                Turning the controller on brings you to the home screen. The
+                Turning the remote control on brings you to the home screen. The
                 battery level is in the top right.
               </CardText>
             </ScreenCard>
@@ -309,7 +309,7 @@ export default function RemoteControlPage() {
             >
               <CardText>
                 Swipe right from the home screen to see the channels. The
-                controller has 10 of them. Move a stick or flick a switch and
+                remote control has 10 of them. Move a stick or flick a switch and
                 the matching channel moves with it, which is the quickest way to
                 see what is mapped where. Slide your finger up and down to
                 scroll through the rest.
@@ -369,7 +369,7 @@ export default function RemoteControlPage() {
                   A serial protocol that carries every channel down a single wire, instead of one PWM wire per channel. The car&apos;s receiver feeds the OSCORE board over S.BUS.
                 </InfoNote>{' '}
                 in the Serial column. After changing it, put the receiver in
-                bind mode and pair it with the transmitter again, or the car
+                bind mode and pair it with the remote control again, or the car
                 will not respond.
               </CardText>
             </ScreenCard>

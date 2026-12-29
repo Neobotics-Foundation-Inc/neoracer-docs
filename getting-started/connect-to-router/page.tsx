@@ -87,31 +87,31 @@ export default function ConnectToRouterPage() {
       <ScrollReveal>
         <section style={{ paddingBottom: 36 }}>
           <DisplayHeading size="lg">
-            THE <Red>DASHBOARDS</Red>
+            THE <Red>WEB APPS</Red>
           </DisplayHeading>
           <p style={{ fontFamily: NB.bodyFont, fontSize: 16, lineHeight: 1.65, color: NB.textMutedBeige, maxWidth: 720 }}>
-            Once connected to the router, you can interact with the car through
-            the router&apos;s IP address, which is static at{' '}
-            <code style={{ fontFamily: NB.monoFont }}>192.168.10.100</code>. The
-            next page uses the Health dashboard and JupyterLab.
+            Once connected to the router, open the car by name at{' '}
+            <code style={{ fontFamily: NB.monoFont }}>http://neoracer.local/</code>. If the name does not resolve,
+            use the car&apos;s address on the router network,{' '}
+            <code style={{ fontFamily: NB.monoFont }}>192.168.10.100</code>. The next page uses JupyterLab.
           </p>
           <DataTable
             columns={[
-              { key: 'what', label: 'Key dashboards', accent: true },
+              { key: 'what', label: 'Key pages', accent: true },
               { key: 'where', label: 'Address', mono: true },
             ]}
             rows={[
-              { what: 'Health dashboard (live status of the sensors and services)', where: 'http://192.168.10.100:8080' },
-              { what: 'JupyterLab (write and run code on the car)', where: 'http://192.168.10.100:8888' },
+              { what: 'Home page (the web apps and System Health)', where: 'http://neoracer.local/' },
+              { what: 'JupyterLab (write and run code on the car)', where: 'http://neoracer.local/jupyter/' },
             ]}
           />
           <div style={{ marginTop: 18 }}>
             <DashList
               items={[
-                <>For interacting with the dashboards, see{' '}
-                  <em style={{ color: NB.textMutedBeige }}>(coming soon)</em>.</>,
-                <>For different methods to access the car, see{' '}
-                  <em style={{ color: NB.textMutedBeige }}>Networking (coming soon)</em>.</>,
+                <>For the pages the car serves, see{' '}
+                  <a href="/docs/software/web-apps" style={{ color: NB.neoboticsRed, fontWeight: 700 }}>Web apps</a>.</>,
+                <>For other ways to connect to the car, see{' '}
+                  <a href="/docs/software/networking" style={{ color: NB.neoboticsRed, fontWeight: 700 }}>Networking</a>.</>,
               ]}
             />
           </div>

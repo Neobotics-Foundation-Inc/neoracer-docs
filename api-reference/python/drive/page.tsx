@@ -129,6 +129,15 @@ rc.go()`}</Code>
             degrees. The library maps them to the car's real throttle and steering
             range, which is what lets the same script run on the car.
           </Callout>
+          <Callout type="note" title="One program drives at a time">
+            On the car, only one program drives at a time. While one has the
+            car, a second program&apos;s commands are not forwarded. A notebook
+            keeps the car until its kernel is restarted. The home page header
+            shows which program is driving. See the{' '}
+            <a href="/docs/reference/faq" style={{ color: NB.neoboticsRed, fontWeight: 700 }}>
+              FAQ
+            </a>.
+          </Callout>
         </section>
       </ScrollReveal>
 

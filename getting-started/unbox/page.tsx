@@ -17,7 +17,7 @@ import { Crumbs, PrevNext } from '@/components/docs/DocsPrimitives';
 export const metadata: Metadata = {
   alternates: { canonical: 'https://neobotics.org/docs/getting-started/unbox' },
   title: 'Unbox · Setup · NeoRacer Docs',
-  description: 'What\'s in the box: the car, controller, charger, router, and antenna, plus the small accessories that ship alongside them.',
+  description: 'What\'s in the box: the car, remote control, charger, router, and antenna, plus the small accessories that ship alongside them.',
 };
 
 const ACCESSORIES = [
@@ -48,12 +48,12 @@ const ACCESSORIES = [
   },
   {
     src: '/images/unboxing/unbox-flysky-cable.jpeg',
-    name: 'Controller data cable',
+    name: 'Remote control data cable',
     d: "USB-A to micro-USB, for updating the Flysky's firmware from a computer. If needed.",
   },
   {
     src: '/images/unboxing/unbox-flysky-bracket.jpeg',
-    name: 'Controller bracket',
+    name: 'Remote control bracket',
     d: "The Flysky's metal bracket and its two screws. Not used.",
   },
   {
@@ -97,7 +97,7 @@ export default function UnboxPage() {
       <ScrollReveal>
         <Fig
           label="FIG. A / YOUR NEORACER SHIPMENT"
-          caption={<>The NeoRacer ships in a single cardboard box holding two smaller boxes: the NeoRacer box and the FlySky controller box. The NeoRacer box contains the car itself, <a href="https://www.cudy.com/en-us/products/tr1200-1-0" target="_blank" rel="noopener noreferrer" style={{ color: NB.neoboticsRed, fontWeight: 700 }}>the Cudy router</a>, <a href="https://www.toolkitrc.com/product/m4ac/" target="_blank" rel="noopener noreferrer" style={{ color: NB.neoboticsRed, fontWeight: 700 }}>the ToolkitRC M4AC charger</a>, and accessories such as screws, sidepods, antennas, and zip ties (see below). The Cudy router box contains an Ethernet cable and a USB-C cable, and the FlySky box contains the controller, a USB-A to micro-USB cable, and its metal bracket.</>}
+          caption={<>The NeoRacer ships in a single cardboard box holding two smaller boxes: the NeoRacer box and the FlySky remote control box. The NeoRacer box contains the car itself, <a href="https://www.cudy.com/en-us/products/tr1200-1-0" target="_blank" rel="noopener noreferrer" style={{ color: NB.neoboticsRed, fontWeight: 700 }}>the Cudy router</a>, <a href="https://www.toolkitrc.com/product/m4ac/" target="_blank" rel="noopener noreferrer" style={{ color: NB.neoboticsRed, fontWeight: 700 }}>the ToolkitRC M4AC charger</a>, and accessories such as screws, sidepods, antennas, and zip ties (see below). The Cudy router box contains an Ethernet cable and a USB-C cable, and the FlySky box contains the remote control, a USB-A to micro-USB cable, and its metal bracket.</>}
         >
           <BoxContentsDiagram />
 

@@ -177,7 +177,7 @@ print(mag)     # magnetic field vector`}
             Before the data reaches ROS, the firmware removes each
             sensor&apos;s steady bias and combines the accelerometer and
             gyroscope into an orientation quaternion. The{' '}
-            <code style={{ fontFamily: NB.monoFont }}>/imu</code> topic carries
+            <code style={{ fontFamily: NB.monoFont }}>/imu/fused</code> topic carries
             both: the orientation, and the corrected acceleration and turn
             rates. Use the orientation if you want a heading without extra
             work. Use the acceleration and turn rates if you want to write your

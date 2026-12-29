@@ -87,16 +87,21 @@ def update():
 
 rc.set_start_update(start, update)
 rc.go()`}</Code>
-          <Callout type="note" title="Where the detections come from">
-            Detections are produced by the driver&apos;s inference node, which
-            runs a trained model against the camera stream. Datasets for training
-            are collected with the camlabel dashboard into{' '}
-            <code style={{ fontFamily: NB.monoFont }}>~/data</code>, described on
-            the{' '}
+          <Callout type="note" title="On the car only">
+            Detections come from the driver&apos;s inference node, which runs a
+            YOLO model on the camera stream and publishes{' '}
+            <code style={{ fontFamily: NB.monoFont }}>/edgetpu/inference</code>. The node is off at boot. Run{' '}
+            <code style={{ fontFamily: NB.monoFont }}>racecar setup ml</code> once on the car, then start the
+            detector next to the running stack:
+            <Code lang="bash">{`racecar launch inference`}</Code>
+            Press Ctrl+C to stop it. While it is off, the list is empty. The
+            home page shows a YOLO inference card while it runs. Datasets for
+            training are collected with the camlabel dashboard into{' '}
+            <code style={{ fontFamily: NB.monoFont }}>~/neoracer_data/datasets</code>, described on the{' '}
             <a href="/docs/software/workspaces" style={{ color: NB.neoboticsRed, fontWeight: 700 }}>
               File system
             </a>{' '}
-            page. If no model is loaded, the list is empty.
+            page.
           </Callout>
         </section>
       </ScrollReveal>

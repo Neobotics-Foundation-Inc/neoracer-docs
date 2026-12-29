@@ -90,7 +90,7 @@ export default function DrivetrainPage() {
           <PhotoSteps
             items={[
               {
-                text: 'The ESC has its own switch, located inside the chassis. It is on by default. If the ESC is switched off, the car will not move, even if you use the transmitter.',
+                text: 'The ESC has its own switch, located inside the chassis. It is on by default. If the ESC is switched off, the car will not move, even from the remote control.',
                 photos: [
                   {
                     src: '/images/drivetrain/esc-switch.jpeg',

@@ -274,7 +274,7 @@ sudo apt install ./osr-updater_1.0.1_arm64.deb`}</Code>
         <section style={{ position: 'relative', paddingBottom: 40 }}>
           <div style={{ position: 'relative', zIndex: 1 }}>
             <DisplayHeading size="lg">
-              STOP THE PROGRAMS THAT USE THE <Red>CONTROLLER</Red>
+              STOP THE PROGRAMS THAT USE THE <Red>BOARD</Red>
             </DisplayHeading>
             <p style={body}>In a terminal on the car:</p>
             <Code lang="bash">{`sudo systemctl stop neoracer-watchdog neoracer-teleop
@@ -295,8 +295,9 @@ systemctl list-units 'neoracer-*' --state=active --no-legend`}</Code>
                   ],
                 },
                 {
-                  text: <>The dashboard, Jupyter, pursuit and V2V services can stay
-                    running. They do not open the controller&apos;s serial port.</>,
+                  text: <>Every other unit can stay running. Only teleop opens the
+                    board&apos;s serial port. The watchdog is stopped so that it
+                    does not start teleop again.</>,
                 },
                 {
                   text: <>If the services are still running, this error appears
@@ -414,7 +415,7 @@ systemctl list-units 'neoracer-*' --state=active --no-legend`}</Code>
             <DashList
               items={[
                 <>The rate should be about 200 Hz.</>,
-                <>The web dashboard on port 8080 should show live data.</>,
+                <>System Health on the car&apos;s home page should show live data.</>,
                 <>The teleop log may print one &quot;Unknown serial frame
                   tag&quot; warning at startup. That warning is harmless.</>,
               ]}

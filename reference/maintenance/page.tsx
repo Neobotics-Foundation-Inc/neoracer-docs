@@ -82,7 +82,7 @@ export default function MaintenancePage() {
                 { key: 'fix', label: 'If it fails' },
               ]}
               rows={[
-                { item: 'Battery level', when: 'Each use', how: 'Check the charge on the dashboard (port 8080).', fix: 'Charge with the included charger.' },
+                { item: 'Battery level', when: 'Each use', how: 'Check the battery card on the car\'s home page, http://neoracer.local/.', fix: 'Charge with the included charger.' },
                 { item: 'Battery appearance', when: 'Weekly', how: 'No swelling, cracks, leaks.', fix: 'Stop and contact support.' },
                 { item: 'Connectors', when: 'Each use', how: 'Seated, no heat marks.', fix: 'Reseat. If a connector heats up, stop.' },
               ]}
@@ -118,8 +118,9 @@ export default function MaintenancePage() {
             </DisplayHeading>
             <DashList
               items={[
-                <>Charge on the balance charger (30 W, 1&ndash;4S, AC 100&ndash;240 V, XT60). Cut power once it shows green. The full routine is on <Link href="/docs/getting-started/charge-and-power" style={{ color: NB.neoboticsRed, fontWeight: 700 }}>Charge &amp; power</Link>.</>,
+                <>Charge on the balance charger (30 W, 1 to 4S, AC 100 to 240 V, XT60). Cut power once it shows green. The full routine is on <Link href="/docs/getting-started/charge-and-power" style={{ color: NB.neoboticsRed, fontWeight: 700 }}>Charge &amp; power</Link>.</>,
                 <>Keep the charge above 20%. Over-discharge causes irreversible damage. Stop at once if the pack drops fast or overheats.</>,
+                <>The battery guard warns at 11.1 V and again at 10.95 V, on the terminals, the dot matrix and the home page. The board stops the motor below 10.8 V. See <Link href="/docs/reference/troubleshooting" style={{ color: NB.neoboticsRed, fontWeight: 700 }}>Troubleshooting</Link>.</>,
                 <>Do not run the car below 0 °C or above 40 °C. Keep the pack firmly fixed.</>,
               ]}
             />
@@ -142,12 +143,12 @@ export default function MaintenancePage() {
                   { key: 'v', label: 'Requirement' },
                 ]}
                 rows={[
-                  { k: 'Charge level', v: '40–60% (about 3.7–3.85 V/cell); never full or empty' },
+                  { k: 'Charge level', v: '40 to 60% (about 3.7 to 3.85 V per cell), never full or empty' },
                   { k: 'Temperature', v: '−10 °C to 55 °C' },
                   { k: 'Humidity', v: '≤ 85% RH, no condensation' },
                   { k: 'Method', v: 'Powered off, battery stored separately' },
                   { k: 'Environment', v: 'Dry, ventilated, free of corrosive gases' },
-                  { k: 'Regular check', v: 'Every 2–3 months; recharge to about 50% if below 40%' },
+                  { k: 'Regular check', v: 'Every 2 to 3 months. Recharge to about 50% if below 40%' },
                 ]}
               />
             </div>
@@ -159,7 +160,7 @@ export default function MaintenancePage() {
                   { key: 'v', label: 'Requirement' },
                 ]}
                 rows={[
-                  { k: 'Battery', v: 'Discharge to 40–60%, remove and carry separately' },
+                  { k: 'Battery', v: 'Discharge to 40 to 60%, remove and carry separately' },
                   { k: 'Packaging', v: 'Original box or a padded shipping case' },
                   { k: 'Cables', v: 'Secured so nothing pulls in transit' },
                   { k: 'Sensors', v: 'LiDAR and camera in shockproof packing' },
@@ -183,15 +184,14 @@ export default function MaintenancePage() {
             SHUT <Red>DOWN</Red>
           </DisplayHeading>
           <p style={{ fontFamily: NB.bodyFont, fontSize: 16, lineHeight: 1.65, color: NB.textMutedBeige, maxWidth: 720 }}>
-            Stop the software before you cut power, then put the car away. The full
+            Shut the Jetson down before you cut power, then put the car away. The full
             power-off order is on{' '}
             <Link href="/docs/hardware/compute" style={{ color: NB.neoboticsRed, fontWeight: 700 }}>Compute</Link>.
           </p>
-          <Code lang="bash">{`# Stop every ROS launch (Ctrl+C in each terminal), then:
-sudo shutdown -h now`}</Code>
+          <Code lang="bash">{`sudo shutdown -h now`}</Code>
           <DashList
             items={[
-              <>Once the Jetson has shut down, switch off the module and unplug the battery XT60.</>,
+              <>Once the Jetson has shut down, switch the car off and unplug the battery XT60.</>,
               <>Wipe dust off the wheels and chassis, and check connectors and cables.</>,
               <>Cover the car against dust. Store it in a stable, dry place, out of sunlight and out of reach of children, with the half-charged pack kept separately.</>,
             ]}

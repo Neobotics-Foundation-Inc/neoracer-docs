@@ -13,6 +13,32 @@ Versions follow semantic versioning, adapted for documentation:
 
 Each merged pull request bumps the version once and adds its entry here.
 
+## [0.9.7] - 2026-12-28 (#29)
+
+### Changed
+
+- Setup, Connect to the router: The web apps replaces The dashboards. The home
+  page and JupyterLab open by name at neoracer.local, with the router address
+  as the fallback, and the two links lead to Web apps and Networking.
+- Setup, Test the system: JupyterLab opens at its /jupyter/ address.
+- Setup, Unbox; Hardware, Remote control and Drivetrain: the Flysky is the
+  remote control throughout, never the transmitter or the controller. The Who
+  drives table says the user drives with the sticks and a program or
+  navigation drives in autonomy.
+- Hardware, IMU: the fused topic is /imu/fused.
+- Hardware, Compute: the power-off steps stop a program or a notebook, not
+  RViz.
+- Software, Firmware flashing: every unit but teleop and the watchdog stays
+  running during an update, and System Health shows the sensors afterwards.
+- API Reference, Python, rc.vision: the note says object detection is off at
+  boot, that racecar setup ml runs once, and how to start the detector.
+  Datasets land under ~/neoracer_data.
+- API Reference, Python, rc.drive: a note on the drive lease, one program at a
+  time.
+- Reference, Maintenance: the battery check uses the home page's battery card
+  and names the battery guard levels, the shutdown step is the shutdown
+  command alone, and the ranges are written without dashes.
+
 ## [0.9.6] - 2026-12-28 (#28)
 
 ### Added

@@ -165,7 +165,7 @@ export default function ComputePage() {
           </p>
           <DashList
             items={[
-              <>Shut down any running notebook cells or host apps like RViz.</>,
+              <>Stop any running program or notebook.</>,
               <>Shut down the Jetson from a terminal:</>,
             ]}
           />
